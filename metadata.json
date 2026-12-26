@@ -1,0 +1,6 @@
+{
+  "name": "Anti Theft Camera Pro",
+  "description": "Offline-first security monitor logging failed unlock attempts via Device Admin with private local camera snapshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

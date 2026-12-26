@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anti Theft Camera Pro</string>
+    <string name="device_admin_label">Anti Theft Protection</string>
+    <string name="device_admin_description">Monitors failed lock-screen unlock attempts on this device so you can review security logs locally.</string>
+    <string name="device_admin_explanation">Enable Device Admin watch-login permission so Anti Theft Camera can record failed unlock attempts locally on your device. No data leaves your phone.</string>
+
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_protection">Protection</string>
+
+    <string name="status_active">ACTIVE · MONITORING</string>
+    <string name="status_inactive">SETUP REQUIRED</string>
+    <string name="status_active_subtitle">Device Admin is watching lock-screen unlock attempts in real time.</string>
+    <string name="status_inactive_subtitle">Activate Device Admin to start logging failed unlock attempts on this device.</string>
+
+    <string name="action_enable_admin">Enable Device Admin</string>
+    <string name="action_disable_admin">Deactivate Admin</string>
+    <string name="action_open_camera">Open Camera Check</string>
+    <string name="action_grant_camera">Grant Camera Access</string>
+    <string name="action_enable_notifications">Enable Alerts</string>
+    <string name="action_clear_history">Clear History</string>
+    <string name="action_export_log">Export Log</string>
+    <string name="action_capture_snapshot">Capture Snapshot</string>
+    <string name="action_switch_camera">Switch Camera</string>
+    <string name="action_send_test_alert">Send Test Alert</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm_clear">Clear All</string>
+    <string name="action_close">Close</string>
+
+    <string name="metric_failed_attempts">Failed</string>
+    <string name="metric_captures">Captures</string>
+    <string name="metric_streak">Streak</string>
+
+    <string name="section_readiness">Protection Readiness</string>
+    <string name="section_activity_log">Failed Unlock Attempts &amp; Log</string>
+    <string name="section_evidence_vault">Local Capture Vault</string>
+    <string name="section_device_admin_policy">Device Admin Policy</string>
+    <string name="section_alert_rules">Alert Rules</string>
+    <string name="section_data_privacy">Privacy &amp; Data</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_failed">Failed</string>
+    <string name="filter_unlocked">Unlocked</string>
+    <string name="filter_system">System</string>
+
+    <string name="empty_logs_title">No security events yet</string>
+    <string name="empty_logs_body">Failed lock-screen attempts and system security events will appear here automatically once Device Admin is enabled.</string>
+    <string name="empty_vault_title">No local captures yet</string>
+    <string name="empty_vault_body">Use the camera viewfinder above to take a verification snapshot saved privately on this device.</string>
+
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_body">Grant camera permission to preview the front camera and save verification snapshots privately in app storage.</string>
+    <string name="camera_policy_note">On modern Android, background receivers cannot silently activate the camera while the screen is locked. Unlock alerts notify you immediately so you can open Camera Check right away.</string>
+
+    <string name="dialog_clear_title">Clear security history?</string>
+    <string name="dialog_clear_body">This permanently removes all recorded unlock logs and private local snapshots from this device. This action cannot be undone.</string>
+    <string name="dialog_disable_admin_title">Deactivate Device Admin?</string>
+    <string name="dialog_disable_admin_body">Turning off Device Admin stops Anti Theft Camera from detecting failed lock-screen unlock attempts until you re-enable it.</string>
+
+    <string name="notif_channel_security_name">Security Alerts</string>
+    <string name="notif_channel_security_desc">Alerts when failed lock-screen unlock attempts are detected.</string>
+    <string name="notif_failed_title">Failed unlock attempt detected</string>
+    <string name="notif_failed_body">Tap to review the security log and run a camera check.</string>
+    <string name="notif_test_title">Test security alert</string>
+    <string name="notif_test_body">Notifications are active and ready to warn you about failed unlock attempts.</string>
+
+    <string name="privacy_badge_title">100% On-Device Storage</string>
+    <string name="privacy_badge_body">allowBackup is disabled. All logs and camera snapshots stay inside private app storage with zero cloud upload or tracking.</string>
+
+    <string name="cd_shield_banner">Anti Theft security shield visual</string>
+    <string name="cd_empty_vault">Vault shield and camera illustration</string>
+    <string name="cd_captured_snapshot">Captured security snapshot</string>
+    <string name="cd_delete_event">Delete event</string>
+    <string name="cd_export_log">Export security log</string>
+    <string name="cd_clear_log">Clear all security logs</string>
+    <string name="cd_flip_camera">Switch front or rear camera</string>
+    <string name="cd_take_photo">Capture verification snapshot</string>
+</resources>
